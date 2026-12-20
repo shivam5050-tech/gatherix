@@ -126,7 +126,7 @@ export function BookingPage() {
 
   if (loading || error && !event) {
     return (
-      <section className="min-h-[60vh] bg-[#faf8ff] py-10 sm:py-14">
+      <section className="min-h-[60vh] bg-[#F8F6F0] py-10 sm:py-14">
         <div className="page-container">
           <Link className="mb-6 inline-flex items-center gap-2 text-sm font-bold text-brand-primary" to="/explore"><ArrowLeft size={16} /> Back to Explore</Link>
           {loading && <p className="rounded-2xl border border-slate-200 bg-white p-8 text-center text-slate-600" role="status">Loading checkout...</p>}
@@ -141,7 +141,7 @@ export function BookingPage() {
 
   if (booking) {
     return (
-      <section className="min-h-[60vh] bg-[#faf8ff] py-10 sm:py-14">
+      <section className="min-h-[60vh] bg-[#F8F6F0] py-10 sm:py-14">
         <div className="page-container max-w-2xl">
           <div className="rounded-2xl border border-emerald-200 bg-white p-6 shadow-sm sm:p-8">
             <CheckCircle2 className="mb-4 text-emerald-600" size={36} />
@@ -168,7 +168,7 @@ export function BookingPage() {
   }
 
   return (
-    <section className="min-h-screen bg-[#faf8ff] py-8 sm:py-12">
+    <section className="min-h-screen bg-[#F8F6F0] py-8 sm:py-12">
       <div className="page-container">
         <Link className="mb-6 inline-flex items-center gap-2 text-sm font-bold text-brand-primary hover:text-brand-primary-dark" to={`/events/${id}`}><ArrowLeft size={16} /> Back to event</Link>
         <div className="mb-7 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
@@ -188,7 +188,7 @@ export function BookingPage() {
             {!isLoggedIn && <p className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">Please <Link className="font-bold underline" to="/login">log in</Link> before reserving tickets.</p>}
             <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
               <h2 className="mb-5 flex items-center gap-2 text-lg font-extrabold"><Ticket className="text-brand-primary" size={19} /> Select tickets</h2>
-              <div className="flex flex-col gap-4 rounded-xl border border-indigo-100 bg-[#faf9ff] p-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex flex-col gap-4 rounded-xl border border-indigo-100 bg-[#F8F6F0] p-4 sm:flex-row sm:items-center sm:justify-between">
                 <div><h3 className="mb-1 font-bold">General admission</h3><p className="mb-0 text-sm text-slate-500">{formatPrice(event.price)} per ticket</p></div>
                 <label className="flex items-center gap-3 text-sm font-semibold text-slate-700">Quantity
                   <select aria-label="Ticket quantity" className="rounded-lg border border-slate-300 bg-white px-3 py-2" disabled={ticketLimit === 0 || submitting} onChange={(changeEvent) => setQuantity(Number(changeEvent.target.value))} value={ticketQuantity || ""}>

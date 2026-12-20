@@ -23,7 +23,7 @@ export function Hero({
   return (
     <section className="relative isolate overflow-hidden bg-violet-100">
       <img alt="" aria-hidden="true" className="absolute inset-0 -z-20 h-full w-full object-cover object-center" src={bg} />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/80 via-[#f5f2ff]/90 to-[#f6f4ff]" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/80 via-[#F8F6F0]/90 to-[#F8F6F0]" />
       <div className="absolute -right-24 top-12 -z-10 size-80 rounded-full bg-fuchsia-200/25 blur-3xl" />
       <div className="page-container py-14 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-4xl text-center">
@@ -31,14 +31,14 @@ export function Hero({
             <Sparkles aria-hidden="true" size={14} /> Find your next experience
           </p>
           <h1 className="mx-auto mt-5 max-w-4xl text-4xl font-black leading-[1.08] tracking-[-0.055em] text-ink sm:text-5xl lg:text-6xl">
-            Discover amazing events <span className="bg-gradient-to-r from-brand-primary via-brand-violet to-brand-pink bg-clip-text text-transparent">around you</span>
+            Discover amazing events <span className="bg-gradient-to-r bg-fuchsia-400 bg-clip-text text-transparent">around you</span>
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-600 sm:text-lg">
             From live music to creative workshops, explore gatherings and experiences that bring people together.
           </p>
         </div>
 
-        <form className="mx-auto mt-9 max-w-5xl rounded-3xl border border-white/80 bg-white p-3 shadow-[0_24px_80px_-32px_rgba(49,46,129,0.4)] sm:mt-11 sm:p-5" onSubmit={handleSubmit}>
+        <form className="mx-auto mt-9 max-w-5xl rounded-3xl border border-white/80 bg-white p-3 shadow-[0_24px_80px_-32px_rgba(68,51,40,0.4)] sm:mt-11 sm:p-5" onSubmit={handleSubmit}>
           <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
             <label className="flex min-w-0 items-center gap-3 rounded-2xl bg-violet-50/80 px-4 py-3.5 focus-within:ring-2 focus-within:ring-brand-primary/30">
               <Search aria-hidden="true" className="shrink-0 text-brand-primary" size={19} />

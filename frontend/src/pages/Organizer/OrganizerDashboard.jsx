@@ -195,7 +195,7 @@ export function OrganizerDashboard() {
   }
 
   return (
-    <section className="min-h-[65vh] bg-[#faf8ff] py-10 sm:py-14">
+    <section className="min-h-[65vh] bg-[#F8F6F0] py-10 sm:py-14">
       <div className="page-container max-w-5xl">
         <p className="mb-2 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-primary">Organizer tools</p>
         <h1 className="mb-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Organizer Dashboard</h1>

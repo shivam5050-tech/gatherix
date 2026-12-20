@@ -51,7 +51,7 @@ export function EventBookings() {
   }, [eventId]);
 
   return (
-    <section className="min-h-[65vh] bg-[#faf8ff] py-10 sm:py-14">
+    <section className="min-h-[65vh] bg-[#F8F6F0] py-10 sm:py-14">
       <div className="page-container max-w-5xl">
         <Link className="mb-6 inline-flex items-center gap-2 text-sm font-bold text-brand-primary hover:text-brand-primary-dark" to="/organizer">
           <ArrowLeft aria-hidden="true" size={16} /> Back to organizer dashboard

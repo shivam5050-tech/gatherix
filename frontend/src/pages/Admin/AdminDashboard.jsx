@@ -46,7 +46,7 @@ export function AdminDashboard() {
   }, [loadStats]);
 
   return (
-    <section className="min-h-[70vh] bg-[#faf8ff] py-10 sm:py-14">
+    <section className="min-h-[70vh] bg-[#F8F6F0] py-10 sm:py-14">
       <div className="page-container">
         <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>

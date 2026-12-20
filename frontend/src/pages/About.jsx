@@ -33,8 +33,8 @@ const benefits = [
 
 export function About() {
   return (
-    <div className="bg-[#faf9ff]">
-      <section className="relative isolate overflow-hidden bg-[#f3f0ff]">
+    <div className="bg-[#F8F6F0]">
+      <section className="relative isolate overflow-hidden bg-[#E9E2D6]">
         <div className="absolute -right-24 -top-24 -z-10 size-80 rounded-full bg-fuchsia-200/40 blur-3xl" />
         <div className="absolute -bottom-32 -left-20 -z-10 size-80 rounded-full bg-indigo-200/50 blur-3xl" />
         <div className="page-container py-16 text-center sm:py-20 lg:py-24">
@@ -76,7 +76,7 @@ export function About() {
         </div>
       </section>
 
-      <section className="section-shell bg-[#f7f6ff]">
+      <section className="section-shell bg-[#E9E2D6]">
         <div className="page-container">
           <div className="mx-auto mb-10 max-w-2xl text-center">
             <p className="mb-2 text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-primary">Our direction</p>
@@ -117,9 +117,9 @@ export function About() {
         </div>
       </section>
 
-      <section className="bg-[#f7f6ff] py-10 sm:py-14">
+      <section className="bg-[#E9E2D6] py-10 sm:py-14">
         <div className="page-container">
-          <div className="rounded-3xl bg-gradient-to-br from-[#181a38] via-[#28265e] to-[#4336b7] px-6 py-9 text-center shadow-xl shadow-indigo-950/15 sm:px-10 sm:py-12">
+          <div className="rounded-3xl bg-gradient-to-br from-[#242424] via-[#684333] to-[#B94F30] px-6 py-9 text-center shadow-xl shadow-indigo-950/15 sm:px-10 sm:py-12">
             <h2 className="mb-3 text-2xl font-extrabold text-white sm:text-3xl">Your next great plan starts here</h2>
             <p className="mx-auto mb-6 max-w-xl text-sm leading-6 text-indigo-100">Browse upcoming events and find something to look forward to.</p>
             <Link className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-indigo-800 transition hover:bg-violet-50" to="/explore">Explore events <ArrowRight aria-hidden="true" size={16} /></Link>

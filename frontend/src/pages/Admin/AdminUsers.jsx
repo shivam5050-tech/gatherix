@@ -84,7 +84,7 @@ export function AdminUsers() {
   }
 
   return (
-    <section className="min-h-[70vh] bg-[#faf8ff] py-10 sm:py-14">
+    <section className="min-h-[70vh] bg-[#F8F6F0] py-10 sm:py-14">
       <div className="page-container">
         <p className="mb-2 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-primary">Gatherix administration</p>
         <h1 className="mb-2 text-3xl font-extrabold tracking-tight sm:text-4xl">User Management</h1>
@@ -142,7 +142,7 @@ export function AdminUsers() {
           ) : (
             <div className="overflow-x-auto">
               <table className="w-full min-w-[68rem] text-left text-sm">
-                <thead className="bg-[#f8f7ff] text-xs uppercase tracking-wide text-slate-500">
+                <thead className="bg-[#E9E2D6] text-xs uppercase tracking-wide text-slate-500">
                   <tr>
                     <th className="px-5 py-4 font-bold" scope="col">Name</th>
                     <th className="px-5 py-4 font-bold" scope="col">Email</th>

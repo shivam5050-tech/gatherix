@@ -5,7 +5,7 @@ export function OrganizerCTA() {
   return (
     <section className="section-shell bg-white" id="organizers">
       <div className="page-container">
-        <div className="relative overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-[#181a38] via-[#28265e] to-[#4336b7] px-6 py-9 text-white shadow-xl shadow-indigo-950/15 sm:px-10 sm:py-12 lg:px-14 lg:py-14">
+        <div className="relative overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-[#242424] via-[#684333] to-[#B94F30] px-6 py-9 text-white shadow-xl shadow-indigo-950/15 sm:px-10 sm:py-12 lg:px-14 lg:py-14">
           <div className="absolute -right-16 -top-24 size-72 rounded-full bg-fuchsia-400/20 blur-3xl" />
           <div className="relative grid items-center gap-8 lg:grid-cols-[1.3fr_0.7fr]">
             <div>

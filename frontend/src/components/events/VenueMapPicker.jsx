@@ -9,7 +9,7 @@ const REVERSE_URL = "https://photon.komoot.io/reverse";
 
 const markerIcon = L.divIcon({
   className: "gatherix-map-marker",
-  html: "<span style=\"display:block;width:22px;height:22px;border:4px solid white;border-radius:50% 50% 50% 0;background:#6d28d9;box-shadow:0 2px 8px #334155;transform:rotate(-45deg)\"></span>",
+  html: "<span style=\"display:block;width:22px;height:22px;border:4px solid white;border-radius:50% 50% 50% 0;background:#B94F30;box-shadow:0 2px 8px #242424;transform:rotate(-45deg)\"></span>",
   iconSize: [28, 28],
   iconAnchor: [14, 24],
 });
@@ -159,7 +159,7 @@ export function VenueMapPicker({ location, city, latitude, longitude, onSelect }
   }
 
   return (
-    <section className="rounded-2xl border border-indigo-100 bg-[#faf9ff] p-4 sm:p-5" aria-labelledby="venue-map-heading">
+    <section className="rounded-2xl border border-indigo-100 bg-[#F8F6F0] p-4 sm:p-5" aria-labelledby="venue-map-heading">
       <div className="mb-4">
         <h2 className="mb-1 text-lg font-extrabold" id="venue-map-heading">Select Venue on Map</h2>
         <p className="mb-0 text-sm text-slate-600">Search for a venue or address, use the map, or set a starting point from your current location. You can move the pin to the actual venue.</p>

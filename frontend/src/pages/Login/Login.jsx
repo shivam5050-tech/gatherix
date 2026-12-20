@@ -1,8 +1,9 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { useFormik } from "formik";
 import * as yup from "yup";
 import { ArrowRight, Eye, EyeOff, TicketCheck } from "lucide-react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import {API_URL} from '../../services/api.js'
 
 const loginSchema = yup.object({
     email: yup.string().trim().email("Enter a valid email address").required("Email is required"),
@@ -20,7 +21,7 @@ export function Login() {
         onSubmit: async (values, { setStatus }) => {
             setStatus("");
             try {
-                let response = await fetch(`${import.meta.env.VITE_API_URL}/login`, {
+                let response = await fetch(`${API_URL}/login`, {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({ email: values.email.trim().toLowerCase(), password: values.password }),
@@ -51,9 +52,9 @@ export function Login() {
     const passwordError = formik.touched.password ? formik.errors.password : "";
 
     return (
-        <main className="bg-[#faf9ff] px-4 py-8 sm:px-6 sm:py-12">
+        <main className="bg-[#F8F6F0] px-4 py-8 sm:px-6 sm:py-12">
             <div className="mx-auto grid min-h-[min(680px,calc(100vh-8rem))] max-w-5xl overflow-hidden rounded-[2rem] border border-indigo-100 bg-white shadow-xl shadow-indigo-950/[0.06] lg:grid-cols-[0.9fr_1.1fr]">
-                <aside className="relative hidden overflow-hidden bg-gradient-to-br from-[#181a38] via-[#28265e] to-[#4336b7] p-10 text-white lg:flex lg:flex-col lg:justify-between lg:p-12">
+                <aside className="relative hidden overflow-hidden bg-gradient-to-br from-[#242424] via-[#684333] to-[#B94F30] p-10 text-white lg:flex lg:flex-col lg:justify-between lg:p-12">
                     <div className="absolute -right-20 top-20 size-64 rounded-full bg-fuchsia-400/20 blur-3xl" />
                     <Link className="relative inline-flex items-center gap-3 text-xl font-extrabold text-white" to="/" aria-label="Gatherix home">
                         <span className="grid size-10 place-items-center rounded-xl bg-white/15">G</span> Gatherix

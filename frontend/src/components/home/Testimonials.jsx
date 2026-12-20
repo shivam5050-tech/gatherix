@@ -8,7 +8,7 @@ const samples = [
 
 export function Testimonials() {
   return (
-    <section className="section-shell bg-[#f7f6ff]" id="stories">
+    <section className="section-shell bg-[#E9E2D6]" id="stories">
       <div className="page-container">
         <div className="mx-auto mb-8 max-w-xl text-center">
           <p className="mb-2 text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-primary">Stories</p>

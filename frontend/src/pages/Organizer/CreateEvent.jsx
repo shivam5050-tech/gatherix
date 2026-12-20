@@ -124,7 +124,7 @@ export function CreateEvent() {
 
   if (!isLoggedIn) {
     return (
-      <section className="min-h-[60vh] bg-[#faf8ff] py-10 sm:py-14">
+      <section className="min-h-[60vh] bg-[#F8F6F0] py-10 sm:py-14">
         <div className="page-container max-w-3xl">
           <Link className="mb-6 inline-flex items-center gap-2 text-sm font-bold text-brand-primary" to="/organizer"><ArrowLeft size={16} /> Back to dashboard</Link>
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
@@ -138,7 +138,7 @@ export function CreateEvent() {
   }
 
   return (
-    <section className="min-h-screen bg-[#faf8ff] py-8 sm:py-12">
+    <section className="min-h-screen bg-[#F8F6F0] py-8 sm:py-12">
       <div className="page-container max-w-6xl">
         <Link className="mb-6 inline-flex items-center gap-2 text-sm font-bold text-brand-primary hover:text-brand-primary-dark" to="/organizer"><ArrowLeft size={16} /> Back to dashboard</Link>
 

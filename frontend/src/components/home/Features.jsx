@@ -8,7 +8,7 @@ const features = [
 
 export function Features() {
   return (
-    <section className="section-shell bg-[#f7f6ff]" id="features">
+    <section className="section-shell bg-[#E9E2D6]" id="features">
       <div className="page-container">
         <div className="mx-auto mb-9 max-w-2xl text-center">
           <p className="mb-2 text-[11px] font-extrabold uppercase tracking-[0.18em] text-brand-primary">Made for finding your next thing</p>

@@ -13,7 +13,7 @@ const categories = [
 
 export function CategorySection({ selectedCategory = "", onSelectCategory = () => {} }) {
   return (
-    <section className="section-shell bg-[#f8f7ff]" id="categories">
+    <section className="section-shell bg-[#E9E2D6]" id="categories">
       <div className="page-container">
         <div className="mb-7 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>

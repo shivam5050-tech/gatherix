@@ -22,7 +22,7 @@ const footerGroups = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-indigo-100 bg-[#f3f2ff]">
+    <footer className="border-t border-indigo-100 bg-[#E9E2D6]">
       <div className="page-container grid gap-9 py-10 sm:grid-cols-2 sm:py-12 lg:grid-cols-[1.5fr_1fr_1fr] lg:gap-12 lg:py-14">
         <div>
           <Link aria-label="Gatherix home" className="inline-flex items-center gap-2.5" to="/">

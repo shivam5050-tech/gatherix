@@ -3,7 +3,7 @@ import { EventCard } from "../events/EventCard";
 
 export function TrendingEvents({ events = [], loading = false, error = "", onRetry, onClearFilters }) {
   return (
-    <section className="section-shell scroll-mt-20 bg-gradient-to-b from-[#f3f2ff] to-[#faf9ff]" id="events">
+    <section className="section-shell scroll-mt-20 bg-gradient-to-b from-[#E9E2D6] to-[#F8F6F0]" id="events">
       <div className="page-container">
         <div className="mb-7 flex items-end justify-between gap-4">
           <div>

@@ -26,7 +26,7 @@ export function Profile() {
   }
 
   return (
-    <section className="min-h-[60vh] bg-[#faf8ff] py-10 sm:py-14">
+    <section className="min-h-[60vh] bg-[#F8F6F0] py-10 sm:py-14">
       <div className="page-container max-w-3xl">
         <p className="mb-2 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-primary">Your account</p>
         <h1 className="mb-7 text-3xl font-extrabold tracking-tight sm:text-4xl">Profile</h1>
@@ -50,7 +50,7 @@ export function Profile() {
               </div>
             </div>
 
-            <dl className="mt-7 grid gap-4 rounded-xl bg-[#f8f7ff] p-4 sm:grid-cols-2 sm:p-5">
+            <dl className="mt-7 grid gap-4 rounded-xl bg-[#E9E2D6] p-4 sm:grid-cols-2 sm:p-5">
               <div className="sm:col-span-2">
                 <dt className="text-xs font-semibold text-slate-500">Email</dt>
                 <dd className="mb-0 mt-1 break-all text-sm font-semibold text-slate-800">{user?.email || "Not available"}</dd>

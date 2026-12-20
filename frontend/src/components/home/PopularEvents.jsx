@@ -43,7 +43,7 @@ export function PopularEvents({ events = [], city = "", loading = false, error =
         </div>
 
         {loading ? (
-          <p className="rounded-2xl border border-slate-200 bg-[#faf9ff] px-5 py-8 text-center text-sm text-slate-600" role="status">Loading more event ideas...</p>
+          <p className="rounded-2xl border border-slate-200 bg-[#F8F6F0] px-5 py-8 text-center text-sm text-slate-600" role="status">Loading more event ideas...</p>
         ) : error ? (
           <div className="rounded-2xl border border-rose-200 bg-rose-50 px-5 py-8 text-center">
             <p className="mb-3 text-sm text-rose-800">More events could not be loaded. Try again.</p>
@@ -54,7 +54,7 @@ export function PopularEvents({ events = [], city = "", loading = false, error =
             {visibleEvents.map((event) => <EventCard compact event={event} key={event._id || `${event.title}-${event.date}`} />)}
           </div>
         ) : (
-          <p className="rounded-2xl border border-dashed border-slate-200 bg-[#faf9ff] px-5 py-8 text-center text-sm text-slate-600">
+          <p className="rounded-2xl border border-dashed border-slate-200 bg-[#F8F6F0] px-5 py-8 text-center text-sm text-slate-600">
             {activeFilter === "free" ? "No free events match the current search." : activeFilter === "week" ? "No events in the next 7 days match the current search." : "No events match the current search yet."}
           </p>
         )}

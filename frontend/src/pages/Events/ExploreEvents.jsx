@@ -70,7 +70,7 @@ export function ExploreEvents() {
   }
 
   return (
-    <section className="min-h-[65vh] bg-[#faf8ff] py-10 sm:py-14">
+    <section className="min-h-[65vh] bg-[#F8F6F0] py-10 sm:py-14">
       <div className="page-container">
         <div className="mb-8">
           <p className="mb-2 text-xs font-extrabold uppercase tracking-[0.16em] text-brand-primary">Find something to do</p>

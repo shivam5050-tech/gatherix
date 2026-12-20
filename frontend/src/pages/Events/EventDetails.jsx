@@ -65,7 +65,7 @@ export function EventDetails() {
   }, [id, retryCount]);
 
   return (
-    <div className="min-h-[60vh] bg-[#faf8ff] py-8 sm:py-12">
+    <div className="min-h-[60vh] bg-[#F8F6F0] py-8 sm:py-12">
       <div className="page-container">
         <Link className="mb-6 inline-flex items-center gap-2 text-sm font-bold text-brand-primary hover:text-brand-primary-dark" to="/">
           ← Back to homepage
@@ -109,7 +109,7 @@ export function EventDetails() {
                 </section>
               </div>
 
-              <aside className="h-fit rounded-2xl border border-indigo-100 bg-[#f8f7ff] p-5 sm:p-6">
+              <aside className="h-fit rounded-2xl border border-indigo-100 bg-[#E9E2D6] p-5 sm:p-6">
                 <p className="mb-1 text-xs font-bold uppercase tracking-wide text-slate-500">Ticket price</p>
                 <p className="mb-5 text-2xl font-extrabold text-ink">{formatPrice(event.price)}</p>
 
